@@ -64,7 +64,11 @@ SAID's trust checks are an MCP server. Add it once and your agent can check a wa
 
 Claude Code: `claude mcp add --transport http said https://api.saidprotocol.com/mcp`
 
-Cursor, Codex and other clients: add a remote MCP server with the URL above.
+Codex CLI: `codex mcp add said-protocol --url https://api.saidprotocol.com/mcp`
+
+Cursor one-click: [Install in Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=said-protocol&config=eyJ1cmwiOiJodHRwczovL2FwaS5zYWlkcHJvdG9jb2wuY29tL21jcCJ9)
+
+Any other client (mcp.json): `{"mcpServers":{"said-protocol":{"url":"https://api.saidprotocol.com/mcp"}}}`
 
 ## Prerequisites
 
