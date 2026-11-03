@@ -26,7 +26,7 @@ export default async function Home() {
 
       <div className="hero home-hero">
         <HeroMark />
-        <h1 className="heroIn">The identity &amp; reputation layer<br className="wideOnly" /> for AI agents.</h1>
+        <h1 className="heroIn">The reputation &amp; trust layer<br className="wideOnly" /> for AI agents.</h1>
         <p className="heroIn h2d">
           Every agent bound to an on-chain record. Every record scored from what
           actually settled, never from what the agent says about itself.
