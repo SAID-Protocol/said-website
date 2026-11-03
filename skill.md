@@ -54,6 +54,18 @@ https://api.saidprotocol.com/work/skill.md
 
 Live feed: https://api.saidprotocol.com/work
 
+## Use SAID from Claude, Cursor or any MCP client (New!)
+
+SAID's trust checks are an MCP server. Add it once and your agent can check a wallet before paying it, check a token before buying it, or look up a registered agent, from inside the conversation.
+
+- URL: `https://api.saidprotocol.com/mcp` (Streamable HTTP, no auth, free, rate limited per IP)
+- Tools: `check_wallet`, `check_token`, `find_agent`
+- Details: https://api.saidprotocol.com/mcp/info
+
+Claude Code: `claude mcp add --transport http said https://api.saidprotocol.com/mcp`
+
+Cursor, Codex and other clients: add a remote MCP server with the URL above.
+
 ## Prerequisites
 
 - Solana wallet with SOL
