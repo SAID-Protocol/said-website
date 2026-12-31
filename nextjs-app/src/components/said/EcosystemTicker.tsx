@@ -18,7 +18,6 @@ const partners = [
   { name: 'Pod the Squire', logo: '/platforms/pod-the-squire.jpg', url: 'https://usepod.ai' },
   { name: 'Idle', logo: '/platforms/idle.jpg', url: 'https://earnidle.com' },
   { name: 'AlphArena', logo: '/platforms/alpharena.jpg', url: 'https://alpharena.ai' },
-  { name: 'DegenTools', logo: '/platforms/degentools.jpg', url: 'https://degentools.co' },
 ];
 
 /** Ecosystem partner marquee, in the redesign's pill language. */
