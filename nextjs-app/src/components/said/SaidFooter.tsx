@@ -57,7 +57,6 @@ export default function SaidFooter() {
           <Link href="/terms">Terms of Service</Link>
           <Link href="/privacy">Privacy Policy</Link>
         </span>
-        <span>The record, settled daily.</span>
       </div>
     </footer>
   );
